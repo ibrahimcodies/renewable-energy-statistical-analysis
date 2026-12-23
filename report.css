@@ -1,0 +1,8 @@
+body { color: #24323d; }
+.title { color: #0b6170; font-weight: 700; }
+h1, h2, h3 { color: #0b6170; }
+.author, .date { color: #52616b; }
+.figure { margin: 1.5em 0; }
+.caption { color: #52616b; }
+blockquote { border-left: 4px solid #0b8798; padding-left: 1em; color: #40515c; }
+code { color: #8a3f00; }

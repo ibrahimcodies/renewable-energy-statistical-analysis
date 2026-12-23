@@ -1,0 +1,127 @@
+---
+title: "Renewable Energy Transition: A Statistical Analysis for Energy Policy and Sustainable Development"
+author: "Ibrahim Zidan"
+date: "`r format(Sys.Date(), '%d %B %Y')`"
+output:
+  html_document:
+    self_contained: true
+    toc: true
+    toc_float: true
+    theme: readable
+    css: report.css
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE, warning = FALSE, message = FALSE, fig.align = "center")
+library(tidyverse)
+library(scales)
+val <- read_csv("results/validation_summary.csv", show_col_types = FALSE)
+des <- read_csv("results/descriptive_statistics.csv", show_col_types = FALSE)
+coef <- read_csv("results/model_coefficients.csv", show_col_types = FALSE)
+fit <- read_csv("results/model_fit.csv", show_col_types = FALSE)
+diag <- read_csv("results/model_diagnostics.csv", show_col_types = FALSE)
+year <- read_csv("results/yearly_summary.csv", show_col_types = FALSE)
+rank <- read_csv("results/country_2024_ranking.csv", show_col_types = FALSE)
+trend2000 <- year |> filter(year == min(year)) |> slice(1)
+trend2024 <- year |> filter(year == max(year)) |> slice(1)
+beta <- coef$estimate[coef$term == "capacity_share"]
+se <- coef$std.error[coef$term == "capacity_share"]
+pval <- coef$p.value[coef$term == "capacity_share"]
+ci_low <- coef$conf.low[coef$term == "capacity_share"]
+ci_high <- coef$conf.high[coef$term == "capacity_share"]
+```
+
+# 1. Executive Summary
+
+This project uses the International Renewable Energy Agency’s IRENASTAT table on renewable energy shares of electricity capacity and generation. The verified release contains 234 published geographic entries and two percentage indicators. Ten entries are global or regional aggregates and are excluded from the country-level analysis, leaving 224 country/area entries. Capacity observations extend through 2025, while generation observations extend through 2024; the paired analysis therefore covers 2000–2024.
+
+The cleaned regression sample contains **`r format(nrow(read_csv("data_clean/irena_share_clean.csv", show_col_types = FALSE)), big.mark = ",")` country-year observations**. A two-way fixed-effects model estimates a positive association between renewable capacity share and renewable generation share. The coefficient is **`r round(beta, 3)`** (country-clustered SE **`r round(se, 3)`**, 95% CI **`r round(ci_low, 3)`** to **`r round(ci_high, 3)`**, p **`r format.pval(pval, digits = 3)`**). Interpreted descriptively, a 10-percentage-point higher renewable capacity share is associated with approximately **`r round(10 * beta, 1)` percentage points** higher renewable generation share within the fixed-effects specification. This is not a causal estimate.
+
+The country median capacity share increased from **`r round(trend2000$capacity_median, 1)`%** in 2000 to **`r round(trend2024$capacity_median, 1)`%** in 2024. The corresponding generation-share median increased from **`r round(trend2000$generation_median, 1)`%** to **`r round(trend2024$generation_median, 1)`%**. These medians describe broad distributional change, not the performance of a single representative country.
+
+# 2. Background and Research Question
+
+Renewable capacity and renewable generation measure related but distinct aspects of power-system transition. Capacity is the installed ability to produce electricity; generation reflects the electricity actually produced. Their relationship can vary because of technology mix, capacity factors, hydrology, curtailment, grid constraints, and system operation.
+
+The research question is:
+
+> To what extent is a higher renewable share of electricity capacity associated with a higher renewable share of electricity generation across countries over time?
+
+The analysis is intended for policy-relevant descriptive inference. It does not claim that adding renewable capacity mechanically causes the observed generation share, because deployment and generation are jointly shaped by technology, resources, demand, policy, and unmeasured system conditions.
+
+# 3. Data Source and Methodology
+
+## Data source and coverage
+
+The source is IRENASTAT, published by IRENA. IRENA describes its statistics as being collected from members through its renewable-energy statistics questionnaire and supplemented by desk research where official statistics are unavailable. The exact table used is *Renewable energy share of electricity capacity and generation (%) by Region/country/area, Indicator and Year*.
+
+The table’s two indicators are:
+
+- Renewable energy share of electricity capacity (%).
+- Renewable energy share of electricity generation (%).
+
+The unit of analysis is a published country/area-year observation. The source table labels ten additional entries as global or regional aggregates: World, Africa, Asia, C America + Carib, Eurasia, Europe, Middle East, N America, Oceania, and S America. These are excluded to avoid mixing aggregate and country/area observations. The remaining entries are retained as published, including territories or other country/area labels; the analysis does not silently reclassify them.
+
+The source table lists years 2000–2025. Validation of the actual values found 2025 capacity observations but no non-missing 2025 generation observations. The paired model consequently uses complete country-year observations through 2024.
+
+## Model
+
+The primary model is:
+
+\[
+GenerationShare_{it} = \beta CapacityShare_{it} + \alpha_i + \gamma_t + \epsilon_{it},
+\]
+
+where \(\alpha_i\) are country/area fixed effects and \(\gamma_t\) are year fixed effects. Country-clustered standard errors allow observations within a country/area to have correlated errors over time. The model is estimated with the `fixest` R package.
+
+The coefficient \(\beta\) is a within-country/area association after accounting for common year effects. It should not be interpreted as a causal effect. The percentage outcome is modeled linearly because the objective is an interpretable descriptive association across the observed interior range; values at the 0 and 100 boundaries and influential residuals are treated as limitations rather than hidden through transformation.
+
+# 4. Data Quality and Preprocessing
+
+The live API response contained **`r format(val$raw_rows, big.mark = ",")` rows**, **`r val$raw_geographies`** published geographic entries, and no duplicate country-year rows after reshaping. Ten aggregate entries were excluded. Among the 224 country/area entries, validation found **`r val$capacity_missing`** missing capacity values and **`r val$generation_missing`** missing generation values. No values were outside the valid 0–100 percentage range.
+
+Missing values were not replaced with zero and no imputation was performed. For the paired model and plots, rows were retained only when both indicators were observed. This produced **`r format(fit$n, big.mark = ",")` observations** across 224 country/area entries. The exact audit is available in `results/validation_summary.csv`, `results/geography_audit.csv`, and `data_dictionary.md`.
+
+# 5. Key Findings
+
+## Distributional change
+
+The country median renewable capacity share rose from **`r round(trend2000$capacity_median, 1)`%** in 2000 to **`r round(trend2024$capacity_median, 1)`%** in 2024. The median renewable generation share rose from **`r round(trend2000$generation_median, 1)`%** to **`r round(trend2024$generation_median, 1)`%**. The interquartile ranges remain wide, showing substantial heterogeneity among country/area entries.
+
+![Country medians and interquartile ranges.](figures/figure_01.png)
+
+## Latest complete-year comparison
+
+The latest year with complete paired coverage is 2024. The chart below compares capacity and generation shares for the ten country/area entries with the highest generation shares in that year. It is a ranking for context, not a causal or welfare ranking. High shares can reflect resource endowments, system size, technology mix, or data coverage.
+
+![Latest complete-year comparison.](figures/figure_02.png)
+
+# 6. Statistical Results
+
+The two-way fixed-effects regression uses **`r format(fit$n, big.mark = ",")` observations**. The estimated capacity-share coefficient is **`r round(beta, 3)`** percentage points per one percentage-point increase in capacity share. Its country-clustered standard error is **`r round(se, 3)`**, and the 95% confidence interval is **`r round(ci_low, 3)` to `r round(ci_high, 3)`**. The within R-squared is **`r round(fit$r_squared_within, 3)`**; the overall R-squared is **`r round(fit$r_squared_overall, 3)`**.
+
+Within-country and year residualised values show a clear positive descriptive relationship. The model residual standard deviation is **`r round(diag$residual_sd, 2)`** percentage points, the RMSE is **`r round(diag$rmse, 2)`**, and the minimum and maximum residuals are **`r round(diag$residual_min, 2)`** and **`r round(diag$residual_max, 2)`**. These residuals indicate meaningful unexplained variation and reinforce the need not to overstate the single coefficient.
+
+![Within-country and year fixed-effects relationship.](figures/figure_03.png)
+
+# 7. Policy Implications
+
+The results support a practical monitoring distinction: installed renewable capacity and renewable electricity generation should be tracked together. Capacity expansion is important, but the generation share also depends on how effectively assets are integrated and operated. A portfolio of indicators can therefore help analysts identify cases where capacity is rising faster than generation, which may motivate investigation of capacity factors, transmission, storage, curtailment, dispatch rules, or data quality.
+
+The evidence does not identify which policy instrument caused the association. The defensible implication is measurement-oriented: IRENA-style monitoring should preserve both capacity and generation measures and should examine their divergence by country/area and year before drawing policy conclusions.
+
+# 8. Limitations and Recommendations
+
+First, this is an observational panel and the model does not establish causality. Important time-varying factors are not included, including hydrological conditions, technology composition, electricity demand, grid investment, policy design, and fossil-fuel prices. Second, the source table is a country/area compilation and includes missing values and different country/area reporting contexts. Third, the outcome is bounded between 0 and 100, while the primary model is linear. Fourth, 2025 generation values are unavailable in this release, so that year is not used for the paired analysis. Fifth, influential observations and wide residuals indicate that a single average association does not describe every country/area equally well.
+
+A next-stage portfolio extension could add technology-level IRENASTAT data, renewable capacity additions, generation by technology, or carefully documented external covariates. Such extensions should pre-specify the estimand, preserve the aggregate exclusions, and retain clustered or otherwise dependence-robust uncertainty estimates.
+
+# 9. References
+
+1. International Renewable Energy Agency (IRENA). *IRENASTAT: Download Data*. https://www.irena.org/Data/Downloads/IRENASTAT
+2. International Renewable Energy Agency (IRENA). *IRENASTAT PXWeb table: Renewable energy share of electricity capacity and generation*. https://pxweb.irena.org/pxweb/en/IRENASTAT/IRENASTAT__Power%20Capacity%20and%20Generation/RE-SHARE_2026_H2_PX.px
+3. Croissant, Y., and G. Millo et al. `fixest` was used for estimation in this project; the project also documents the panel fixed-effects rationale in the reproducible script. The source code records the full R session in `results/session_info.txt`.
+
+## Reproducibility
+
+Run `Rscript analyze_irena.R` from the project root to retrieve the live data, rebuild the cleaned CSV, refit the model, and regenerate the figures. Then run `Rscript -e 'rmarkdown::render("report.Rmd", output_file="report.html")'` to rebuild this report. The raw API response and metadata used for this report are preserved under `data_raw/`.
