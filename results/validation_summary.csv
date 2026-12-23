@@ -1,0 +1,2 @@
+raw_rows,raw_geographies,aggregate_geographies_excluded,country_geographies,duplicate_country_year_rows,min_year,max_year,capacity_nonmissing_year_max,generation_nonmissing_year_max,capacity_missing,generation_missing,out_of_range_values
+12168,234,10,224,0,2000,2025,2025,2024,28,255,0

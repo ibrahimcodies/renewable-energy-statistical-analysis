@@ -1,0 +1,2 @@
+observations,countries,min_year,max_year,capacity_mean,capacity_median,capacity_sd,capacity_min,capacity_max,generation_mean,generation_median,generation_sd,generation_min,generation_max
+5569,224,2000,2024,31.18614293409948,23.05,29.571740017757527,0,100,31.548177410666188,17.8,33.25746781037569,0,100

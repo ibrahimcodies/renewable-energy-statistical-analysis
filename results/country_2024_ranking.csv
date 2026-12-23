@@ -1,0 +1,225 @@
+country,year,capacity_share,generation_share
+Albania,2024,97.1,100
+Bhutan,2024,99.66,100
+Ethiopia,2024,98.37,100
+Nepal,2024,98.48,100
+Paraguay,2024,99.7,99.99
+Iceland,2024,97.52,99.98
+Lesotho,2024,99.42,99.83
+South Georgia,2024,67.58,98.96
+Eswatini,2024,95.23,98.93
+Congo DR,2024,88.64,98.89
+Uganda,2024,94.95,98.47
+Uruguay,2024,77.8,98.42
+Norway,2024,98.83,97.92
+Guinea,2024,66.01,97.91
+Cent Afr Rep,2024,45.19,97.46
+Burundi,2024,60.48,97.3
+Tokelau,2024,87.79,94.09
+Andorra,2024,97.14,93.43
+Reunion,2024,89.87,92.6
+Tajikistan,2024,88.88,92.31
+Namibia,2024,75.54,91.3
+Kenya,2024,82.96,89.63
+Costa Rica,2024,85.89,89.39
+Venezuela,2024,47.53,89.18
+Denmark,2024,71.77,89.04
+Brazil,2024,87.08,88.04
+Kyrgyzstan,2024,78.2,87.78
+Afghanistan,2024,65.87,84.91
+New Zealand,2024,80.22,84.9
+Mozambique,2024,78.14,84.44
+Austria,2024,84.81,82.25
+Zambia,2024,86.33,81.65
+Georgia,2024,75.02,80.24
+Portugal,2024,79.12,79.03
+Malawi,2024,79.62,78.96
+Lithuania,2024,64.83,78.25
+Lao PDR,2024,86.25,77.46
+Belize,2024,39.88,77.29
+Cameroon,2024,68.1,77.05
+Greenland,2024,48.97,77.04
+Angola,2024,63.73,74.13
+Liberia,2024,49.66,73.67
+Latvia,2024,70.87,73.44
+Panama,2024,67.43,73.01
+Croatia,2024,80.38,72.45
+Sweden,2024,77.44,69.37
+El Salvador,2024,62.66,68.97
+Chile,2024,63.26,68.42
+Ecuador,2024,59.1,68.01
+Canada,2024,70.87,65.49
+Switzerland,2024,84.35,65.09
+Djibouti,2024,39.54,63.75
+Colombia,2024,70.41,62.35
+Guatemala,2024,70.68,62
+Korea DPR,2024,60.07,61.86
+Suriname,2024,27.48,61.29
+Nicaragua,2024,46.39,61.21
+Sudan,2024,49.16,60.97
+Montenegro,2024,79.76,59.74
+Peru,2024,45.44,59.55
+Mali,2024,50.92,58.71
+Zimbabwe,2024,40.98,56.73
+Faroe Islands,2024,48.81,56.59
+Estonia,2024,74.89,56.49
+Germany,2024,67.37,56.31
+Finland,2024,66.78,56.13
+Spain,2024,65.03,55.92
+Fiji,2024,48.94,54.06
+Honduras,2024,59.35,52.12
+Sri Lanka,2024,64.76,51.87
+Madagascar,2024,28.79,51.24
+Sierra Leone,2024,44.48,51.15
+UK,2024,57.25,50.43
+Netherlands,2024,61.22,50.14
+Luxembourg,2024,39.24,50.07
+Italy,2024,51.92,49.58
+Greece,2024,62.06,47.81
+Cambodia,2024,58.79,46.46
+Ireland,2024,52.73,46.08
+Türkiye,2024,59.42,45.94
+Romania,2024,67.74,45.79
+Rwanda,2024,44.25,45.45
+Fr Guiana,2024,51.07,44.42
+Palestine,2024,93.82,43.24
+Viet Nam,2024,57.92,42.32
+Pakistan,2024,34.82,41.02
+Congo Rep,2024,26.68,40.68
+Slovenia,2024,51.23,40.43
+Myanmar,2024,49.31,39.84
+Ghana,2024,30.18,39.66
+Argentina,2024,34.98,39.35
+North Macedonia,2024,55.82,39.35
+Bosnia Herzg,2024,50.65,38.38
+Gabon,2024,46.54,38.08
+Eq Guinea,2024,31.7,37.97
+Australia,2024,53.34,34.67
+New Caledon,2024,35.1,34.56
+Belgium,2024,55.72,34.39
+Papua N Guin,2024,33.77,33.54
+Bolivia,2024,32.56,33.26
+Nigeria,2024,21.57,33.2
+China,2024,54.27,33.11
+Armenia,2024,45.2,32.39
+Serbia,2024,38.26,32.15
+Burkina Faso,2024,38.83,31.58
+Fr Polynesia,2024,37.53,31.47
+Hungary,2024,55.81,31.42
+Poland,2024,49.62,30.56
+Tanzania,2024,53.47,30.17
+Guadeloupe,2024,39.62,29.57
+Bulgaria,2024,48.95,29.53
+Samoa,2024,40.79,29.28
+Mauritania,2024,36.8,28.25
+France,2024,48.22,27.33
+Togo,2024,37.76,26.37
+Martinique,2024,30.03,25.02
+Cote d Ivoire,2024,33.94,24.94
+Falklands Malv,2024,19.96,24.84
+Jordan,2024,38.97,24.84
+Morocco,2024,38.66,24.51
+BES Islands,2024,46.99,24.35
+Curacao,2024,29.17,24.35
+Palau,2024,39.74,24.3
+Cyprus,2024,38.02,23.71
+Slovakia,2024,33.18,23.64
+Haiti,2024,16.98,23.53
+South Africa,2024,20.72,22.99
+USA,2024,33.79,22.91
+Japan,2024,35.39,22.79
+Vanuatu,2024,35.04,22.71
+Dominica,2024,32.69,22.37
+Philippines,2024,30.07,21.56
+Cabo Verde,2024,26.84,21.48
+Thailand,2024,20.81,21.15
+Malaysia,2024,25.7,21.01
+Lebanon,2024,33.06,20.65
+India,2024,38.26,19.11
+Mexico,2024,28.46,18.98
+Russian Fed,2024,22.51,18.87
+Dominican Rep,2024,37.44,18.42
+Mauritius,2024,33.21,18.2
+Ukraine,2024,32.1,18.17
+St Vincent Gren,2024,19.45,18.06
+Indonesia,2024,13.78,18.04
+Tuvalu,2024,59.22,17.92
+Czechia,2024,27.45,16.71
+Kiribati,2024,38.49,15.99
+Cook Is,2024,23.12,15.69
+Uzbekistan,2024,27.51,15.61
+Malta,2024,28.65,15.37
+Kazakhstan,2024,22.44,14.96
+Tonga,2024,46.33,14.95
+Aruba,2024,16.25,14.6
+Israel,2024,25.21,13.81
+Somalia,2024,14.15,13.64
+Azerbaijan,2024,21.29,13.54
+Micronesia,2024,17.98,13.5
+Moldova Rep,2024,17.63,12.69
+Mayotte,2024,23.98,12.51
+Egypt,2024,12.48,12.43
+Guinea Bissau,2024,8.93,12.27
+Niue,2024,43.47,11.54
+Senegal,2024,22.04,11.51
+Chinese Taipei,2024,31.04,11.1
+Jamaica,2024,16.79,10.8
+Montserrat,2024,8.88,10.75
+Barbados,2024,19.16,10.45
+Eritrea,2024,11.06,10.07
+Yemen,2024,18.75,9.95
+Solomon Is,2024,11.61,9.83
+Kosovo,2024,14.76,9.34
+Nauru,2024,11.77,8.82
+United Arab Em,2024,14.29,8.82
+Korea Rep,2024,24.96,8.71
+Guam,2024,19.28,8.07
+Comoros,2024,17.3,8.05
+Puerto Rico,2024,16.55,7.9
+Maldives,2024,11.68,7.79
+Antigua Barb,2024,12.42,7.16
+Niger,2024,15.6,6.65
+Sao Tome Prn,2024,9.31,6.35
+South Sudan,2024,13.53,5.79
+Seychelles,2024,18.8,5.59
+Marshall Is,2024,7.89,5.1
+Chad,2024,1.66,5.06
+Iran IR,2024,13.49,4.84
+Oman,2024,6.23,4.81
+Syrian AR,2024,29.27,4.75
+Mongolia,2024,20.37,4.66
+Tunisia,2024,15.17,4.59
+St Kitts Nevis,2024,7.72,4.39
+Cuba,2024,13.45,3.81
+Singapore,2024,12.46,3.7
+Benin,2024,10.62,3.53
+Qatar,2024,7.22,3.43
+Anguilla,2024,6.08,3.34
+Guyana,2024,17.87,3.31
+Belarus,2024,4.26,2.93
+Saudi Arabia,2024,6.95,2.82
+Cayman Is,2024,6.77,2.71
+US Virgin Is,2024,8.49,2.69
+Bangladesh,2024,3.98,2.53
+Br Virgin Is,2024,5.01,2.28
+Turks Caicos,2024,3.4,2.01
+St Lucia,2024,5.51,1.88
+Iraq,2024,4.71,1.86
+Grenada,2024,5.53,1.62
+Bahamas,2024,2.35,1.57
+Amer Samoa,2024,12.85,1.56
+China HK SAR,2024,4.27,1
+Algeria,2024,2.09,0.97
+Gambia,2024,13.97,0.93
+St Martin,2024,3.58,0.81
+Bahrain,2024,0.69,0.54
+Kuwait,2024,0.56,0.19
+Botswana,2024,6.67,0.17
+Brunei Darsm,2024,0.39,0.08
+St Barth,2024,2.97,0.06
+Trinidad Tobago,2024,0.23,0.06
+Timor Leste,2024,0.23,0.04
+Libya,2024,0.07,0.02
+Turkmenistan,2024,0.03,0.01
+St Maarten,2024,0.07,0
+St Pierre Mq,2024,0,0

@@ -1,0 +1,7 @@
+Retrieved UTC: 2026-10-24 17:47:16 UTC
+API: https://pxweb.irena.org/api/v1/en/IRENASTAT/Power%20Capacity%20and%20Generation/RE-SHARE_2026_H2_PX.px
+Source page: https://www.irena.org/Data/Downloads/IRENASTAT
+The API table was queried for all listed geographies, both indicators, and all listed years.
+Aggregates excluded: World; Africa; Asia; C America + Carib; Eurasia; Europe; Middle East; N America; Oceania; S America
+Missing values were retained during validation and excluded only through complete-case filtering for the paired regression dataset.
+No observations were imputed and no missing value was converted to zero.

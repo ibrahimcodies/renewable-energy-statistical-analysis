@@ -1,0 +1,235 @@
+geography,excluded_aggregate
+World,TRUE
+Africa,TRUE
+Asia,TRUE
+C America + Carib,TRUE
+Eurasia,TRUE
+Europe,TRUE
+Middle East,TRUE
+N America,TRUE
+Oceania,TRUE
+S America,TRUE
+Afghanistan,FALSE
+Antigua Barb,FALSE
+Anguilla,FALSE
+Albania,FALSE
+Armenia,FALSE
+Angola,FALSE
+Argentina,FALSE
+Amer Samoa,FALSE
+Andorra,FALSE
+Australia,FALSE
+Aruba,FALSE
+Austria,FALSE
+Algeria,FALSE
+Azerbaijan,FALSE
+Bahamas,FALSE
+Bahrain,FALSE
+Bangladesh,FALSE
+Barbados,FALSE
+Belarus,FALSE
+Belgium,FALSE
+Belize,FALSE
+Benin,FALSE
+BES Islands,FALSE
+Bhutan,FALSE
+Bolivia,FALSE
+Bosnia Herzg,FALSE
+Botswana,FALSE
+Br Virgin Is,FALSE
+Brazil,FALSE
+Brunei Darsm,FALSE
+Bulgaria,FALSE
+Burkina Faso,FALSE
+Burundi,FALSE
+Cabo Verde,FALSE
+Cambodia,FALSE
+Cameroon,FALSE
+Canada,FALSE
+Cayman Is,FALSE
+Cent Afr Rep,FALSE
+Chad,FALSE
+Chile,FALSE
+China,FALSE
+China HK SAR,FALSE
+Chinese Taipei,FALSE
+Colombia,FALSE
+Comoros,FALSE
+Congo DR,FALSE
+Congo Rep,FALSE
+Cook Is,FALSE
+Costa Rica,FALSE
+Cote d Ivoire,FALSE
+Croatia,FALSE
+Cuba,FALSE
+Curacao,FALSE
+Cyprus,FALSE
+Czechia,FALSE
+Denmark,FALSE
+Djibouti,FALSE
+Dominica,FALSE
+Dominican Rep,FALSE
+Ecuador,FALSE
+Egypt,FALSE
+El Salvador,FALSE
+Eq Guinea,FALSE
+Eritrea,FALSE
+Estonia,FALSE
+Eswatini,FALSE
+Ethiopia,FALSE
+Falklands Malv,FALSE
+Faroe Islands,FALSE
+Fiji,FALSE
+Finland,FALSE
+Fr Guiana,FALSE
+Fr Polynesia,FALSE
+France,FALSE
+Gabon,FALSE
+Gambia,FALSE
+Georgia,FALSE
+Germany,FALSE
+Ghana,FALSE
+Greece,FALSE
+Greenland,FALSE
+Grenada,FALSE
+Guadeloupe,FALSE
+Guam,FALSE
+Guatemala,FALSE
+Guinea,FALSE
+Guinea Bissau,FALSE
+Guyana,FALSE
+Haiti,FALSE
+Honduras,FALSE
+Hungary,FALSE
+Iceland,FALSE
+India,FALSE
+Indonesia,FALSE
+Iran IR,FALSE
+Iraq,FALSE
+Ireland,FALSE
+Israel,FALSE
+Italy,FALSE
+Jamaica,FALSE
+Japan,FALSE
+Jordan,FALSE
+Kazakhstan,FALSE
+Kenya,FALSE
+Kiribati,FALSE
+Korea DPR,FALSE
+Korea Rep,FALSE
+Kosovo,FALSE
+Kuwait,FALSE
+Kyrgyzstan,FALSE
+Lao PDR,FALSE
+Latvia,FALSE
+Lebanon,FALSE
+Lesotho,FALSE
+Liberia,FALSE
+Libya,FALSE
+Lithuania,FALSE
+Luxembourg,FALSE
+Madagascar,FALSE
+Malawi,FALSE
+Malaysia,FALSE
+Maldives,FALSE
+Mali,FALSE
+Malta,FALSE
+Marshall Is,FALSE
+Martinique,FALSE
+Mauritania,FALSE
+Mauritius,FALSE
+Mayotte,FALSE
+Mexico,FALSE
+Micronesia,FALSE
+Moldova Rep,FALSE
+Mongolia,FALSE
+Montenegro,FALSE
+Montserrat,FALSE
+Morocco,FALSE
+Mozambique,FALSE
+Myanmar,FALSE
+Namibia,FALSE
+Nauru,FALSE
+Nepal,FALSE
+Netherlands,FALSE
+New Caledon,FALSE
+New Zealand,FALSE
+Nicaragua,FALSE
+Niger,FALSE
+Nigeria,FALSE
+Niue,FALSE
+North Macedonia,FALSE
+Norway,FALSE
+Oman,FALSE
+Pakistan,FALSE
+Palau,FALSE
+Palestine,FALSE
+Panama,FALSE
+Papua N Guin,FALSE
+Paraguay,FALSE
+Peru,FALSE
+Philippines,FALSE
+Poland,FALSE
+Portugal,FALSE
+Puerto Rico,FALSE
+Qatar,FALSE
+Reunion,FALSE
+Romania,FALSE
+Russian Fed,FALSE
+Rwanda,FALSE
+Samoa,FALSE
+Sao Tome Prn,FALSE
+Saudi Arabia,FALSE
+Senegal,FALSE
+Serbia,FALSE
+Seychelles,FALSE
+Sierra Leone,FALSE
+Singapore,FALSE
+Slovakia,FALSE
+Slovenia,FALSE
+Solomon Is,FALSE
+Somalia,FALSE
+South Africa,FALSE
+South Georgia,FALSE
+South Sudan,FALSE
+Spain,FALSE
+Sri Lanka,FALSE
+St Barth,FALSE
+St Kitts Nevis,FALSE
+St Lucia,FALSE
+St Maarten,FALSE
+St Martin,FALSE
+St Pierre Mq,FALSE
+St Vincent Gren,FALSE
+Sudan,FALSE
+Suriname,FALSE
+Sweden,FALSE
+Switzerland,FALSE
+Syrian AR,FALSE
+Tajikistan,FALSE
+Tanzania,FALSE
+Thailand,FALSE
+Timor Leste,FALSE
+Togo,FALSE
+Tokelau,FALSE
+Tonga,FALSE
+Trinidad Tobago,FALSE
+Tunisia,FALSE
+Türkiye,FALSE
+Turkmenistan,FALSE
+Turks Caicos,FALSE
+Tuvalu,FALSE
+Uganda,FALSE
+UK,FALSE
+Ukraine,FALSE
+United Arab Em,FALSE
+Uruguay,FALSE
+US Virgin Is,FALSE
+USA,FALSE
+Uzbekistan,FALSE
+Vanuatu,FALSE
+Venezuela,FALSE
+Viet Nam,FALSE
+Yemen,FALSE
+Zambia,FALSE
+Zimbabwe,FALSE
